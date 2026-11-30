@@ -1,8 +1,21 @@
 {
-  "fetched_at": "2026-11-26T11:00:51+05:30",
-  "date": "2026-11-26",
+  "fetched_at": "2026-11-30T10:00:21+05:30",
+  "date": "2026-11-30",
   "count": 2,
   "ipos": [
+    {
+      "ipo_id": "airpro-technology-india-sme-ipo",
+      "name": "Airpro Technology India",
+      "board": "SME",
+      "price_low": 99.0,
+      "price_high": 99.0,
+      "open_date": "2026-11-27",
+      "close_date": "2026-12-01",
+      "gmp": 1.0,
+      "gmp_pct": 1.01,
+      "sub_total": 0.79,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "foodlink-fb-holdings-india-ipo",
       "name": "Foodlink F&B Holdings (India)",
@@ -11,22 +24,9 @@
       "price_high": 191.0,
       "open_date": "2026-11-26",
       "close_date": "2026-11-30",
-      "gmp": 16.5,
-      "gmp_pct": 8.64,
-      "sub_total": 0.19,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "shree-siddhivinayak-greentech-industries-sme-ipo",
-      "name": "Shree Siddhivinayak Greentech Industries",
-      "board": "SME",
-      "price_low": 130.0,
-      "price_high": 142.0,
-      "open_date": "2026-11-25",
-      "close_date": "2026-11-27",
-      "gmp": 25.0,
-      "gmp_pct": 17.61,
-      "sub_total": 0.64,
+      "gmp": 3.5,
+      "gmp_pct": 1.83,
+      "sub_total": 1.47,
       "sub_source": "ipoguru"
     }
   ]
