@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T10:00:21+05:30",
+  "fetched_at": "2026-11-30T11:00:51+05:30",
   "date": "2026-11-30",
   "count": 2,
   "ipos": [
@@ -13,7 +13,7 @@
       "close_date": "2026-12-01",
       "gmp": 1.0,
       "gmp_pct": 1.01,
-      "sub_total": 0.79,
+      "sub_total": 0.89,
       "sub_source": "ipoguru"
     },
     {
@@ -24,9 +24,9 @@
       "price_high": 191.0,
       "open_date": "2026-11-26",
       "close_date": "2026-11-30",
-      "gmp": 3.5,
-      "gmp_pct": 1.83,
-      "sub_total": 1.47,
+      "gmp": 3.0,
+      "gmp_pct": 1.57,
+      "sub_total": 1.66,
       "sub_source": "ipoguru"
     }
   ]
