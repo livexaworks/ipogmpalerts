@@ -1,15 +1,4 @@
 {
-  "2026-11-17": {
-    "channel": {
-      "header": null,
-      "ipos": {},
-      "done": "2026-11-17T10:00:22+05:30"
-    },
-    "bot": {
-      "users": {},
-      "done": "2026-11-17T11:00:52+05:30"
-    }
-  },
   "2026-11-18": {
     "channel": {
       "header": 93,
@@ -197,6 +186,22 @@
         ]
       },
       "done": "2026-12-01T11:01:05+05:30"
+    }
+  },
+  "2026-12-02": {
+    "channel": {
+      "header": 114,
+      "ipos": {
+        "matangi-rubber-ipo": 115,
+        "a-j-packaging-sme-ipo": 116,
+        "monomark-engineering-india-ipo": 117,
+        "swara-baby-products-ipo": 118
+      },
+      "done": "2026-12-02T04:45:02+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
