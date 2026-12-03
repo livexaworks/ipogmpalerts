@@ -1,8 +1,34 @@
 {
-  "fetched_at": "2026-12-02T05:58:28+05:30",
-  "date": "2026-12-02",
-  "count": 4,
+  "fetched_at": "2026-12-03T09:52:47+05:30",
+  "date": "2026-12-03",
+  "count": 6,
   "ipos": [
+    {
+      "ipo_id": "encube-ethicals-ipo",
+      "name": "Encube Ethicals",
+      "board": "MAIN",
+      "price_low": 625.0,
+      "price_high": 657.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "gmp": 186.0,
+      "gmp_pct": 28.31,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "vishwas-refoils-consumer-sme-ipo",
+      "name": "Vishwas Refoils & Consumer",
+      "board": "SME",
+      "price_low": 85.0,
+      "price_high": 90.0,
+      "open_date": "2026-12-03",
+      "close_date": "2026-12-07",
+      "gmp": 3.0,
+      "gmp_pct": 3.33,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "swara-baby-products-ipo",
       "name": "Swara Baby Products",
@@ -11,9 +37,9 @@
       "price_high": 111.0,
       "open_date": "2026-12-02",
       "close_date": "2026-12-04",
-      "gmp": 1.0,
-      "gmp_pct": 0.9,
-      "sub_total": null,
+      "gmp": 0.65,
+      "gmp_pct": 0.59,
+      "sub_total": 0.17,
       "sub_source": "ipoguru"
     },
     {
@@ -24,9 +50,9 @@
       "price_high": 65.0,
       "open_date": "2026-12-02",
       "close_date": "2026-12-04",
-      "gmp": 15.0,
-      "gmp_pct": 23.08,
-      "sub_total": null,
+      "gmp": 18.0,
+      "gmp_pct": 27.69,
+      "sub_total": 8.06,
       "sub_source": "ipoguru"
     },
     {
@@ -37,9 +63,9 @@
       "price_high": 172.0,
       "open_date": "2026-12-01",
       "close_date": "2026-12-03",
-      "gmp": 34.0,
-      "gmp_pct": 19.77,
-      "sub_total": 9.62,
+      "gmp": 38.0,
+      "gmp_pct": 22.09,
+      "sub_total": 31.07,
       "sub_source": "ipoguru"
     },
     {
@@ -50,9 +76,9 @@
       "price_high": 180.0,
       "open_date": "2026-12-01",
       "close_date": "2026-12-03",
-      "gmp": 26.0,
-      "gmp_pct": 14.44,
-      "sub_total": 5.0,
+      "gmp": 21.0,
+      "gmp_pct": 11.67,
+      "sub_total": 8.37,
       "sub_source": "ipoguru"
     }
   ]
