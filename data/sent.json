@@ -213,8 +213,24 @@
       "done": "2026-12-04T11:07:10+05:30"
     },
     "bot": {
-      "users": {},
-      "done": null
+      "users": {
+        "ab5edae439e20177": [
+          "_none"
+        ],
+        "5b60f13bfffe295a": [
+          "monomark-engineering-india-ipo",
+          "encube-ethicals-ipo"
+        ],
+        "682a8cce298c069e": [
+          "monomark-engineering-india-ipo",
+          "encube-ethicals-ipo"
+        ],
+        "0830c9eb11a3b986": [
+          "monomark-engineering-india-ipo",
+          "encube-ethicals-ipo"
+        ]
+      },
+      "done": "2026-12-04T11:53:35+05:30"
     }
   }
 }
