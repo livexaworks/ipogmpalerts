@@ -1,8 +1,60 @@
 {
-  "fetched_at": "2026-12-03T11:00:50+05:30",
-  "date": "2026-12-03",
-  "count": 6,
+  "fetched_at": "2026-12-04T11:06:25+05:30",
+  "date": "2026-12-04",
+  "count": 8,
   "ipos": [
+    {
+      "ipo_id": "tmc-transformers-india-ipo",
+      "name": "TMC Transformers India",
+      "board": "MAIN",
+      "price_low": 611.0,
+      "price_high": 642.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "gmp": 34.0,
+      "gmp_pct": 5.3,
+      "sub_total": 0.05,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "travelstack-tech-ipo",
+      "name": "Travelstack Tech",
+      "board": "MAIN",
+      "price_low": 166.0,
+      "price_high": 175.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "gmp": 2.0,
+      "gmp_pct": 1.14,
+      "sub_total": 0.01,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "integris-medtech-ipo",
+      "name": "Integris Medtech",
+      "board": "MAIN",
+      "price_low": 450.0,
+      "price_high": 473.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "gmp": 26.0,
+      "gmp_pct": 5.5,
+      "sub_total": 0.03,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "shree-balajee-tapes-packaging-sme-ipo",
+      "name": "Shree Balajee Tapes & Packaging",
+      "board": "SME",
+      "price_low": 114.0,
+      "price_high": 114.0,
+      "open_date": "2026-12-04",
+      "close_date": "2026-12-08",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.01,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "encube-ethicals-ipo",
       "name": "Encube Ethicals",
@@ -11,9 +63,9 @@
       "price_high": 657.0,
       "open_date": "2026-12-03",
       "close_date": "2026-12-07",
-      "gmp": 192.0,
-      "gmp_pct": 29.22,
-      "sub_total": 0.12,
+      "gmp": 218.0,
+      "gmp_pct": 33.18,
+      "sub_total": 0.95,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +78,7 @@
       "close_date": "2026-12-07",
       "gmp": 3.0,
       "gmp_pct": 3.33,
-      "sub_total": 1.18,
+      "sub_total": 3.01,
       "sub_source": "ipoguru"
     },
     {
@@ -37,9 +89,9 @@
       "price_high": 111.0,
       "open_date": "2026-12-02",
       "close_date": "2026-12-04",
-      "gmp": 0.65,
-      "gmp_pct": 0.59,
-      "sub_total": 0.19,
+      "gmp": 0.5,
+      "gmp_pct": 0.45,
+      "sub_total": 0.24,
       "sub_source": "ipoguru"
     },
     {
@@ -50,35 +102,9 @@
       "price_high": 65.0,
       "open_date": "2026-12-02",
       "close_date": "2026-12-04",
-      "gmp": 18.0,
-      "gmp_pct": 27.69,
-      "sub_total": 13.64,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "matangi-rubber-ipo",
-      "name": "Matangi Rubber",
-      "board": "MAIN",
-      "price_low": 163.0,
-      "price_high": 172.0,
-      "open_date": "2026-12-01",
-      "close_date": "2026-12-03",
-      "gmp": 39.0,
-      "gmp_pct": 22.67,
-      "sub_total": 55.78,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "a-j-packaging-sme-ipo",
-      "name": "A J Packaging",
-      "board": "SME",
-      "price_low": 175.0,
-      "price_high": 180.0,
-      "open_date": "2026-12-01",
-      "close_date": "2026-12-03",
-      "gmp": 21.0,
-      "gmp_pct": 11.67,
-      "sub_total": 10.98,
+      "gmp": 19.0,
+      "gmp_pct": 29.23,
+      "sub_total": 43.2,
       "sub_source": "ipoguru"
     }
   ]

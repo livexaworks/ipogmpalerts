@@ -1,32 +1,4 @@
 {
-  "2026-11-19": {
-    "channel": {
-      "header": 95,
-      "ipos": {
-        "crystal-crop-protection-ipo": 96,
-        "watrana-rentals-sme-ipo": 97,
-        "mahanadi-coalfields-ipo": 98
-      },
-      "done": "2026-11-19T10:00:50+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-11-19T11:01:10+05:30"
-    }
-  },
   "2026-11-23": {
     "channel": {
       "header": 99,
@@ -223,6 +195,26 @@
         ]
       },
       "done": "2026-12-03T11:01:00+05:30"
+    }
+  },
+  "2026-12-04": {
+    "channel": {
+      "header": 126,
+      "ipos": {
+        "monomark-engineering-india-ipo": 127,
+        "swara-baby-products-ipo": 128,
+        "encube-ethicals-ipo": 129,
+        "vishwas-refoils-consumer-sme-ipo": 130,
+        "integris-medtech-ipo": 131,
+        "tmc-transformers-india-ipo": 132,
+        "travelstack-tech-ipo": 133,
+        "shree-balajee-tapes-packaging-sme-ipo": 134
+      },
+      "done": "2026-12-04T11:07:10+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
