@@ -251,8 +251,21 @@
       "done": "2026-12-07T10:01:18+05:30"
     },
     "bot": {
-      "users": {},
-      "done": null
+      "users": {
+        "ab5edae439e20177": [
+          "_none"
+        ],
+        "5b60f13bfffe295a": [
+          "encube-ethicals-ipo"
+        ],
+        "682a8cce298c069e": [
+          "encube-ethicals-ipo"
+        ],
+        "0830c9eb11a3b986": [
+          "encube-ethicals-ipo"
+        ]
+      },
+      "done": "2026-12-07T11:00:57+05:30"
     }
   }
 }

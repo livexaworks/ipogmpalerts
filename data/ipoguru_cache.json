@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T10:00:22+05:30",
+  "fetched_at": "2026-12-07T11:00:50+05:30",
   "date": "2026-12-07",
   "count": 10,
   "ipos": [
@@ -13,7 +13,7 @@
       "close_date": "2026-12-09",
       "gmp": 16.0,
       "gmp_pct": 10.53,
-      "sub_total": 0.0,
+      "sub_total": 0.09,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +26,7 @@
       "close_date": "2026-12-09",
       "gmp": 8.0,
       "gmp_pct": 9.88,
-      "sub_total": 0.0,
+      "sub_total": 0.01,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +39,7 @@
       "close_date": "2026-12-09",
       "gmp": 2.0,
       "gmp_pct": 2.86,
-      "sub_total": 0.0,
+      "sub_total": 0.19,
       "sub_source": "ipoguru"
     },
     {
@@ -52,7 +52,7 @@
       "close_date": "2026-12-09",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.0,
+      "sub_total": 0.3,
       "sub_source": "ipoguru"
     },
     {
@@ -63,9 +63,9 @@
       "price_high": 642.0,
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
-      "gmp": 32.0,
-      "gmp_pct": 4.98,
-      "sub_total": 0.14,
+      "gmp": 31.0,
+      "gmp_pct": 4.83,
+      "sub_total": 0.27,
       "sub_source": "ipoguru"
     },
     {
@@ -78,7 +78,7 @@
       "close_date": "2026-12-08",
       "gmp": 2.5,
       "gmp_pct": 1.43,
-      "sub_total": 0.15,
+      "sub_total": 0.16,
       "sub_source": "ipoguru"
     },
     {
@@ -91,7 +91,7 @@
       "close_date": "2026-12-08",
       "gmp": 14.0,
       "gmp_pct": 2.96,
-      "sub_total": 0.08,
+      "sub_total": 0.14,
       "sub_source": "ipoguru"
     },
     {
@@ -104,7 +104,7 @@
       "close_date": "2026-12-08",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.25,
+      "sub_total": 0.29,
       "sub_source": "ipoguru"
     },
     {
@@ -115,9 +115,9 @@
       "price_high": 657.0,
       "open_date": "2026-12-03",
       "close_date": "2026-12-07",
-      "gmp": 220.0,
-      "gmp_pct": 33.49,
-      "sub_total": 2.23,
+      "gmp": 212.0,
+      "gmp_pct": 32.27,
+      "sub_total": 6.51,
       "sub_source": "ipoguru"
     },
     {
@@ -130,7 +130,7 @@
       "close_date": "2026-12-07",
       "gmp": 1.0,
       "gmp_pct": 1.11,
-      "sub_total": 3.67,
+      "sub_total": 4.8,
       "sub_source": "ipoguru"
     }
   ]
