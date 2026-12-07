@@ -232,5 +232,27 @@
       },
       "done": "2026-12-04T11:53:35+05:30"
     }
+  },
+  "2026-12-07": {
+    "channel": {
+      "header": 135,
+      "ipos": {
+        "encube-ethicals-ipo": 136,
+        "vishwas-refoils-consumer-sme-ipo": 137,
+        "tmc-transformers-india-ipo": 138,
+        "integris-medtech-ipo": 139,
+        "travelstack-tech-ipo": 140,
+        "shree-balajee-tapes-packaging-sme-ipo": 141,
+        "gujarat-victory-forgings-ipo": 142,
+        "yogiraj-powertech-sme-ipo": 143,
+        "shreyas-fabtech-sme-ipo": 144,
+        "cloud-interiors-sme-ipo": 145
+      },
+      "done": "2026-12-07T10:01:18+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
+    }
   }
 }

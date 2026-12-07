@@ -1,8 +1,60 @@
 {
-  "fetched_at": "2026-12-04T11:53:24+05:30",
-  "date": "2026-12-04",
-  "count": 8,
+  "fetched_at": "2026-12-07T10:00:22+05:30",
+  "date": "2026-12-07",
+  "count": 10,
   "ipos": [
+    {
+      "ipo_id": "gujarat-victory-forgings-ipo",
+      "name": "Gujarat Victory Forgings",
+      "board": "MAIN",
+      "price_low": 142.0,
+      "price_high": 152.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "gmp": 16.0,
+      "gmp_pct": 10.53,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "yogiraj-powertech-sme-ipo",
+      "name": "Yogiraj Powertech",
+      "board": "SME",
+      "price_low": 81.0,
+      "price_high": 81.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "gmp": 8.0,
+      "gmp_pct": 9.88,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "shreyas-fabtech-sme-ipo",
+      "name": "Shreyas Fabtech",
+      "board": "SME",
+      "price_low": 66.0,
+      "price_high": 70.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "gmp": 2.0,
+      "gmp_pct": 2.86,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "cloud-interiors-sme-ipo",
+      "name": "Cloud Interiors",
+      "board": "SME",
+      "price_low": 64.0,
+      "price_high": 66.0,
+      "open_date": "2026-12-07",
+      "close_date": "2026-12-09",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "tmc-transformers-india-ipo",
       "name": "TMC Transformers India",
@@ -11,9 +63,9 @@
       "price_high": 642.0,
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
-      "gmp": 34.0,
-      "gmp_pct": 5.3,
-      "sub_total": 0.07,
+      "gmp": 32.0,
+      "gmp_pct": 4.98,
+      "sub_total": 0.14,
       "sub_source": "ipoguru"
     },
     {
@@ -24,9 +76,9 @@
       "price_high": 175.0,
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
-      "gmp": 2.0,
-      "gmp_pct": 1.14,
-      "sub_total": 0.01,
+      "gmp": 2.5,
+      "gmp_pct": 1.43,
+      "sub_total": 0.15,
       "sub_source": "ipoguru"
     },
     {
@@ -37,9 +89,9 @@
       "price_high": 473.0,
       "open_date": "2026-12-04",
       "close_date": "2026-12-08",
-      "gmp": 23.0,
-      "gmp_pct": 4.86,
-      "sub_total": 0.04,
+      "gmp": 14.0,
+      "gmp_pct": 2.96,
+      "sub_total": 0.08,
       "sub_source": "ipoguru"
     },
     {
@@ -52,7 +104,7 @@
       "close_date": "2026-12-08",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.03,
+      "sub_total": 0.25,
       "sub_source": "ipoguru"
     },
     {
@@ -63,9 +115,9 @@
       "price_high": 657.0,
       "open_date": "2026-12-03",
       "close_date": "2026-12-07",
-      "gmp": 219.0,
-      "gmp_pct": 33.33,
-      "sub_total": 1.07,
+      "gmp": 220.0,
+      "gmp_pct": 33.49,
+      "sub_total": 2.23,
       "sub_source": "ipoguru"
     },
     {
@@ -76,35 +128,9 @@
       "price_high": 90.0,
       "open_date": "2026-12-03",
       "close_date": "2026-12-07",
-      "gmp": 3.0,
-      "gmp_pct": 3.33,
-      "sub_total": 3.1,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "swara-baby-products-ipo",
-      "name": "Swara Baby Products",
-      "board": "MAIN",
-      "price_low": 105.0,
-      "price_high": 111.0,
-      "open_date": "2026-12-02",
-      "close_date": "2026-12-04",
-      "gmp": 0.5,
-      "gmp_pct": 0.45,
-      "sub_total": 0.24,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "monomark-engineering-india-ipo",
-      "name": "Monomark Engineering India",
-      "board": "MAIN",
-      "price_low": 60.0,
-      "price_high": 65.0,
-      "open_date": "2026-12-02",
-      "close_date": "2026-12-04",
-      "gmp": 22.0,
-      "gmp_pct": 33.85,
-      "sub_total": 49.15,
+      "gmp": 1.0,
+      "gmp_pct": 1.11,
+      "sub_total": 3.67,
       "sub_source": "ipoguru"
     }
   ]
