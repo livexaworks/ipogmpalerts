@@ -1,31 +1,4 @@
 {
-  "2026-11-23": {
-    "channel": {
-      "header": 99,
-      "ipos": {
-        "watrana-rentals-sme-ipo": 100,
-        "mahanadi-coalfields-ipo": 101
-      },
-      "done": "2026-11-23T10:00:42+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-11-23T11:01:00+05:30"
-    }
-  },
   "2026-11-25": {
     "channel": {
       "header": 102,
@@ -266,6 +239,29 @@
         ]
       },
       "done": "2026-12-07T11:00:57+05:30"
+    }
+  },
+  "2026-12-08": {
+    "channel": {
+      "header": 146,
+      "ipos": {
+        "tmc-transformers-india-ipo": 147,
+        "integris-medtech-ipo": 148,
+        "shree-balajee-tapes-packaging-sme-ipo": 149,
+        "travelstack-tech-ipo": 150,
+        "yogiraj-powertech-sme-ipo": 151,
+        "gujarat-victory-forgings-ipo": 152,
+        "shreyas-fabtech-sme-ipo": 153,
+        "cloud-interiors-sme-ipo": 154,
+        "mehta-hitech-industries-ipo": 155,
+        "milestone-gears-ipo": 156,
+        "mother-agri-food-sme-ipo": 157
+      },
+      "done": "2026-12-08T10:01:31+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
