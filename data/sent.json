@@ -1,30 +1,4 @@
 {
-  "2026-11-25": {
-    "channel": {
-      "header": 102,
-      "ipos": {
-        "shree-siddhivinayak-greentech-industries-sme-ipo": 103
-      },
-      "done": "2026-11-25T10:00:28+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-11-25T11:01:04+05:30"
-    }
-  },
   "2026-11-26": {
     "channel": {
       "header": 104,
@@ -311,6 +285,27 @@
         ]
       },
       "done": "2026-12-09T11:01:08+05:30"
+    }
+  },
+  "2026-12-10": {
+    "channel": {
+      "header": 170,
+      "ipos": {
+        "mehta-hitech-industries-ipo": 171,
+        "milestone-gears-ipo": 172,
+        "mother-agri-food-sme-ipo": 173,
+        "sobo-films-holdings-sme-ipo": 174,
+        "aditya-creative-ornaments-sme-ipo": 175,
+        "incred-holdings-ipo": 176,
+        "veritas-finance-ipo": 177,
+        "lalbaba-engineering-ipo": 178,
+        "social-worth-technologies-ipo": 179
+      },
+      "done": "2026-12-10T00:00:58+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
