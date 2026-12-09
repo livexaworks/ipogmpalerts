@@ -1,8 +1,60 @@
 {
-  "fetched_at": "2026-12-08T11:00:58+05:30",
-  "date": "2026-12-08",
+  "fetched_at": "2026-12-09T10:00:21+05:30",
+  "date": "2026-12-09",
   "count": 11,
   "ipos": [
+    {
+      "ipo_id": "veritas-finance-ipo",
+      "name": "Veritas Finance",
+      "board": "MAIN",
+      "price_low": 333.0,
+      "price_high": 351.0,
+      "open_date": "2026-12-09",
+      "close_date": "2026-12-11",
+      "gmp": 5.0,
+      "gmp_pct": 1.42,
+      "sub_total": 0.69,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "incred-holdings-ipo",
+      "name": "InCred Holdings",
+      "board": "MAIN",
+      "price_low": 123.0,
+      "price_high": 130.0,
+      "open_date": "2026-12-09",
+      "close_date": "2026-12-11",
+      "gmp": 2.0,
+      "gmp_pct": 1.54,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "sobo-films-holdings-sme-ipo",
+      "name": "Sobo Films Holdings",
+      "board": "SME",
+      "price_low": 81.0,
+      "price_high": 81.0,
+      "open_date": "2026-12-09",
+      "close_date": "2026-12-11",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "aditya-creative-ornaments-sme-ipo",
+      "name": "Aditya Creative Ornaments",
+      "board": "SME",
+      "price_low": 101.0,
+      "price_high": 106.0,
+      "open_date": "2026-12-09",
+      "close_date": "2026-12-11",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "mehta-hitech-industries-ipo",
       "name": "Mehta Hitech Industries",
@@ -11,9 +63,9 @@
       "price_high": 240.0,
       "open_date": "2026-12-08",
       "close_date": "2026-12-10",
-      "gmp": 28.0,
-      "gmp_pct": 11.67,
-      "sub_total": 0.21,
+      "gmp": 24.5,
+      "gmp_pct": 10.21,
+      "sub_total": 1.28,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +78,7 @@
       "close_date": "2026-12-10",
       "gmp": 5.0,
       "gmp_pct": 2.25,
-      "sub_total": 0.01,
+      "sub_total": 0.16,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +91,7 @@
       "close_date": "2026-12-10",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.02,
+      "sub_total": 0.09,
       "sub_source": "ipoguru"
     },
     {
@@ -50,9 +102,9 @@
       "price_high": 152.0,
       "open_date": "2026-12-07",
       "close_date": "2026-12-09",
-      "gmp": 7.0,
-      "gmp_pct": 4.61,
-      "sub_total": 0.93,
+      "gmp": 5.5,
+      "gmp_pct": 3.62,
+      "sub_total": 1.25,
       "sub_source": "ipoguru"
     },
     {
@@ -63,9 +115,9 @@
       "price_high": 81.0,
       "open_date": "2026-12-07",
       "close_date": "2026-12-09",
-      "gmp": 15.0,
-      "gmp_pct": 18.52,
-      "sub_total": 0.12,
+      "gmp": 14.0,
+      "gmp_pct": 17.28,
+      "sub_total": 0.4,
       "sub_source": "ipoguru"
     },
     {
@@ -78,7 +130,7 @@
       "close_date": "2026-12-09",
       "gmp": 3.0,
       "gmp_pct": 4.29,
-      "sub_total": 2.23,
+      "sub_total": 2.47,
       "sub_source": "ipoguru"
     },
     {
@@ -89,61 +141,9 @@
       "price_high": 66.0,
       "open_date": "2026-12-07",
       "close_date": "2026-12-09",
-      "gmp": 0.0,
-      "gmp_pct": 0.0,
-      "sub_total": 1.76,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "tmc-transformers-india-ipo",
-      "name": "TMC Transformers India",
-      "board": "MAIN",
-      "price_low": 611.0,
-      "price_high": 642.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "gmp": 12.0,
-      "gmp_pct": 1.87,
-      "sub_total": 0.72,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "travelstack-tech-ipo",
-      "name": "Travelstack Tech",
-      "board": "MAIN",
-      "price_low": 166.0,
-      "price_high": 175.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "gmp": 0.0,
-      "gmp_pct": 0.0,
-      "sub_total": 0.28,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "integris-medtech-ipo",
-      "name": "Integris Medtech",
-      "board": "MAIN",
-      "price_low": 450.0,
-      "price_high": 473.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "gmp": 6.0,
-      "gmp_pct": 1.27,
-      "sub_total": 0.29,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "shree-balajee-tapes-packaging-sme-ipo",
-      "name": "Shree Balajee Tapes & Packaging",
-      "board": "SME",
-      "price_low": 114.0,
-      "price_high": 114.0,
-      "open_date": "2026-12-04",
-      "close_date": "2026-12-08",
-      "gmp": 0.0,
-      "gmp_pct": 0.0,
-      "sub_total": 0.48,
+      "gmp": 5.0,
+      "gmp_pct": 7.58,
+      "sub_total": 2.47,
       "sub_source": "ipoguru"
     }
   ]

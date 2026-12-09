@@ -276,5 +276,28 @@
       },
       "done": "2026-12-08T11:01:06+05:30"
     }
+  },
+  "2026-12-09": {
+    "channel": {
+      "header": 158,
+      "ipos": {
+        "yogiraj-powertech-sme-ipo": 159,
+        "cloud-interiors-sme-ipo": 160,
+        "shreyas-fabtech-sme-ipo": 161,
+        "gujarat-victory-forgings-ipo": 162,
+        "mehta-hitech-industries-ipo": 163,
+        "milestone-gears-ipo": 164,
+        "mother-agri-food-sme-ipo": 165,
+        "incred-holdings-ipo": 166,
+        "veritas-finance-ipo": 167,
+        "aditya-creative-ornaments-sme-ipo": 168,
+        "sobo-films-holdings-sme-ipo": 169
+      },
+      "done": "2026-12-09T10:01:23+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
+    }
   }
 }
