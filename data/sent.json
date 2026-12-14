@@ -341,8 +341,21 @@
       "done": "2026-12-14T10:00:48+05:30"
     },
     "bot": {
-      "users": {},
-      "done": null
+      "users": {
+        "ab5edae439e20177": [
+          "atomberg-technologies-ipo"
+        ],
+        "5b60f13bfffe295a": [
+          "atomberg-technologies-ipo"
+        ],
+        "682a8cce298c069e": [
+          "atomberg-technologies-ipo"
+        ],
+        "0830c9eb11a3b986": [
+          "atomberg-technologies-ipo"
+        ]
+      },
+      "done": "2026-12-14T11:01:03+05:30"
     }
   }
 }
