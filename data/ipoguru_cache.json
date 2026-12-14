@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-11T02:56:50+05:30",
-  "date": "2026-12-11",
-  "count": 9,
+  "fetched_at": "2026-12-14T10:00:19+05:30",
+  "date": "2026-12-14",
+  "count": 5,
   "ipos": [
     {
-      "ipo_id": "oravel-stays-ltd-oravel-stays-oyo-ipo",
-      "name": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO)",
+      "ipo_id": "oravel-stays-ltd-oyo-ipo",
+      "name": "Oravel Stays Ltd (OYO)",
       "board": "MAIN",
       "price_low": 12.0,
       "price_high": 13.0,
       "open_date": "2026-12-11",
       "close_date": "2026-12-15",
-      "gmp": 0.6,
-      "gmp_pct": 4.62,
-      "sub_total": null,
+      "gmp": 0.5,
+      "gmp_pct": 3.85,
+      "sub_total": 0.4,
       "sub_source": "ipoguru"
     },
     {
@@ -24,9 +24,9 @@
       "price_high": 127.0,
       "open_date": "2026-12-11",
       "close_date": "2026-12-15",
-      "gmp": 40.0,
-      "gmp_pct": 31.5,
-      "sub_total": null,
+      "gmp": 65.0,
+      "gmp_pct": 51.18,
+      "sub_total": 2.0,
       "sub_source": "ipoguru"
     },
     {
@@ -37,9 +37,9 @@
       "price_high": 178.0,
       "open_date": "2026-12-11",
       "close_date": "2026-12-15",
-      "gmp": 10.0,
-      "gmp_pct": 5.62,
-      "sub_total": null,
+      "gmp": 34.0,
+      "gmp_pct": 19.1,
+      "sub_total": 0.3,
       "sub_source": "ipoguru"
     },
     {
@@ -50,9 +50,9 @@
       "price_high": 179.0,
       "open_date": "2026-12-10",
       "close_date": "2026-12-14",
-      "gmp": 2.0,
-      "gmp_pct": 1.12,
-      "sub_total": 0.31,
+      "gmp": 6.0,
+      "gmp_pct": 3.35,
+      "sub_total": 0.38,
       "sub_source": "ipoguru"
     },
     {
@@ -63,61 +63,9 @@
       "price_high": 422.0,
       "open_date": "2026-12-10",
       "close_date": "2026-12-14",
-      "gmp": 83.0,
-      "gmp_pct": 19.67,
-      "sub_total": 0.39,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "veritas-finance-ipo",
-      "name": "Veritas Finance",
-      "board": "MAIN",
-      "price_low": 333.0,
-      "price_high": 351.0,
-      "open_date": "2026-12-09",
-      "close_date": "2026-12-11",
-      "gmp": 3.0,
-      "gmp_pct": 0.85,
-      "sub_total": 0.31,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "incred-holdings-ipo",
-      "name": "InCred Holdings",
-      "board": "MAIN",
-      "price_low": 123.0,
-      "price_high": 130.0,
-      "open_date": "2026-12-09",
-      "close_date": "2026-12-11",
-      "gmp": 1.25,
-      "gmp_pct": 0.96,
-      "sub_total": 0.69,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "sobo-films-holdings-sme-ipo",
-      "name": "Sobo Films Holdings",
-      "board": "SME",
-      "price_low": 81.0,
-      "price_high": 81.0,
-      "open_date": "2026-12-09",
-      "close_date": "2026-12-11",
-      "gmp": 11.0,
-      "gmp_pct": 13.58,
-      "sub_total": 0.24,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "aditya-creative-ornaments-sme-ipo",
-      "name": "Aditya Creative Ornaments",
-      "board": "SME",
-      "price_low": 101.0,
-      "price_high": 106.0,
-      "open_date": "2026-12-09",
-      "close_date": "2026-12-11",
-      "gmp": 2.0,
-      "gmp_pct": 1.89,
-      "sub_total": 0.76,
+      "gmp": 82.0,
+      "gmp_pct": 19.43,
+      "sub_total": 1.53,
       "sub_source": "ipoguru"
     }
   ]

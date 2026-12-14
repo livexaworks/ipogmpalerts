@@ -327,5 +327,22 @@
       },
       "done": "2026-12-11T02:56:57+05:30"
     }
+  },
+  "2026-12-14": {
+    "channel": {
+      "header": 190,
+      "ipos": {
+        "lalbaba-engineering-ipo": 191,
+        "social-worth-technologies-ipo": 192,
+        "atomberg-technologies-ipo": 193,
+        "govindah-nutrition-sme-ipo": 194,
+        "oravel-stays-ltd-oyo-ipo": 195
+      },
+      "done": "2026-12-14T10:00:48+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
+    }
   }
 }
