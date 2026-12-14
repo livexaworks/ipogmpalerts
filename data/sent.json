@@ -1,31 +1,4 @@
 {
-  "2026-11-30": {
-    "channel": {
-      "header": 107,
-      "ipos": {
-        "foodlink-fb-holdings-india-ipo": 108,
-        "airpro-technology-india-sme-ipo": 109
-      },
-      "done": "2026-11-30T10:00:33+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-11-30T11:01:00+05:30"
-    }
-  },
   "2026-12-01": {
     "channel": {
       "header": 110,
@@ -356,6 +329,25 @@
         ]
       },
       "done": "2026-12-14T11:01:03+05:30"
+    }
+  },
+  "2026-12-15": {
+    "channel": {
+      "header": 196,
+      "ipos": {
+        "atomberg-technologies-ipo": 197,
+        "govindah-nutrition-sme-ipo": 198,
+        "oravel-stays-ltd-oyo-ipo": 199,
+        "dasra-healthcare-sme-ipo": 200,
+        "alps-digital-devices-sme-ipo": 201,
+        "meta-tech-ventures-sme-ipo": 202,
+        "paptech-corp-sme-ipo": 203
+      },
+      "done": "2026-12-15T03:13:24+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }

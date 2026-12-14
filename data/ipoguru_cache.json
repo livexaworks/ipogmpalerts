@@ -1,8 +1,60 @@
 {
-  "fetched_at": "2026-12-14T11:00:55+05:30",
-  "date": "2026-12-14",
-  "count": 5,
+  "fetched_at": "2026-12-15T03:12:45+05:30",
+  "date": "2026-12-15",
+  "count": 7,
   "ipos": [
+    {
+      "ipo_id": "dasra-healthcare-sme-ipo",
+      "name": "Dasra Healthcare",
+      "board": "SME",
+      "price_low": 184.0,
+      "price_high": 194.0,
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "gmp": 25.0,
+      "gmp_pct": 12.89,
+      "sub_total": null,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "alps-digital-devices-sme-ipo",
+      "name": "Alps Digital Devices",
+      "board": "SME",
+      "price_low": 112.0,
+      "price_high": 118.0,
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": null,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "paptech-corp-sme-ipo",
+      "name": "Paptech Corp",
+      "board": "SME",
+      "price_low": 95.0,
+      "price_high": 100.0,
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": null,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "meta-tech-ventures-sme-ipo",
+      "name": "Meta Tech Ventures",
+      "board": "SME",
+      "price_low": 77.0,
+      "price_high": 77.0,
+      "open_date": "2026-12-15",
+      "close_date": "2026-12-17",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "oravel-stays-ltd-oyo-ipo",
       "name": "Oravel Stays Ltd (OYO)",
@@ -11,9 +63,9 @@
       "price_high": 13.0,
       "open_date": "2026-12-11",
       "close_date": "2026-12-15",
-      "gmp": 0.55,
-      "gmp_pct": 4.23,
-      "sub_total": 0.5,
+      "gmp": 0.25,
+      "gmp_pct": 1.92,
+      "sub_total": 0.8,
       "sub_source": "ipoguru"
     },
     {
@@ -24,9 +76,9 @@
       "price_high": 127.0,
       "open_date": "2026-12-11",
       "close_date": "2026-12-15",
-      "gmp": 65.0,
-      "gmp_pct": 51.18,
-      "sub_total": 6.0,
+      "gmp": 52.0,
+      "gmp_pct": 40.94,
+      "sub_total": 16.79,
       "sub_source": "ipoguru"
     },
     {
@@ -39,33 +91,7 @@
       "close_date": "2026-12-15",
       "gmp": 34.0,
       "gmp_pct": 19.1,
-      "sub_total": 0.39,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "social-worth-technologies-ipo",
-      "name": "Social Worth Technologies",
-      "board": "MAIN",
-      "price_low": 170.0,
-      "price_high": 179.0,
-      "open_date": "2026-12-10",
-      "close_date": "2026-12-14",
-      "gmp": 4.5,
-      "gmp_pct": 2.51,
-      "sub_total": 0.43,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "lalbaba-engineering-ipo",
-      "name": "Lalbaba Engineering",
-      "board": "MAIN",
-      "price_low": 400.0,
-      "price_high": 422.0,
-      "open_date": "2026-12-10",
-      "close_date": "2026-12-14",
-      "gmp": 82.0,
-      "gmp_pct": 19.43,
-      "sub_total": 5.21,
+      "sub_total": 0.71,
       "sub_source": "ipoguru"
     }
   ]
