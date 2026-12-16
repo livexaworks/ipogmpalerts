@@ -1,32 +1,4 @@
 {
-  "2026-12-01": {
-    "channel": {
-      "header": 110,
-      "ipos": {
-        "airpro-technology-india-sme-ipo": 111,
-        "matangi-rubber-ipo": 112,
-        "a-j-packaging-sme-ipo": 113
-      },
-      "done": "2026-12-01T10:00:40+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-12-01T11:01:05+05:30"
-    }
-  },
   "2026-12-02": {
     "channel": {
       "header": 114,
@@ -361,6 +333,24 @@
         ]
       },
       "done": "2026-12-15T05:04:18+05:30"
+    }
+  },
+  "2026-12-16": {
+    "channel": {
+      "header": 204,
+      "ipos": {
+        "dasra-healthcare-sme-ipo": 205,
+        "meta-tech-ventures-sme-ipo": 206,
+        "alps-digital-devices-sme-ipo": 207,
+        "paptech-corp-sme-ipo": 208,
+        "sillverton-industries-ipo": 209,
+        "svatantra-microfin-ipo": 210
+      },
+      "done": "2026-12-16T06:17:49+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
