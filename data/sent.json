@@ -1,33 +1,4 @@
 {
-  "2026-12-02": {
-    "channel": {
-      "header": 114,
-      "ipos": {
-        "matangi-rubber-ipo": 115,
-        "a-j-packaging-sme-ipo": 116,
-        "monomark-engineering-india-ipo": 117,
-        "swara-baby-products-ipo": 118
-      },
-      "done": "2026-12-02T04:45:02+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-12-02T05:58:37+05:30"
-    }
-  },
   "2026-12-03": {
     "channel": {
       "header": 119,
@@ -364,6 +335,29 @@
         ]
       },
       "done": "2026-12-16T07:07:49+05:30"
+    }
+  },
+  "2026-12-17": {
+    "channel": {
+      "header": 211,
+      "ipos": {
+        "dasra-healthcare-sme-ipo": 212,
+        "meta-tech-ventures-sme-ipo": 213,
+        "alps-digital-devices-sme-ipo": 214,
+        "paptech-corp-sme-ipo": 215,
+        "sillverton-industries-ipo": 216,
+        "svatantra-microfin-ipo": 217,
+        "carlsberg-india-ipo": 218,
+        "ujin-pharma-ipo": 219,
+        "appl-containers-ipo": 220,
+        "harit-industries-sme-ipo": 221,
+        "hotel-polo-towers-ipo": 222
+      },
+      "done": "2026-12-17T10:01:25+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }

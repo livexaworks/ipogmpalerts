@@ -1,8 +1,73 @@
 {
-  "fetched_at": "2026-12-16T07:07:41+05:30",
-  "date": "2026-12-16",
-  "count": 6,
+  "fetched_at": "2026-12-17T10:00:23+05:30",
+  "date": "2026-12-17",
+  "count": 11,
   "ipos": [
+    {
+      "ipo_id": "carlsberg-india-ipo",
+      "name": "Carlsberg India",
+      "board": "MAIN",
+      "price_low": 404.0,
+      "price_high": 425.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "gmp": 90.0,
+      "gmp_pct": 21.18,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "ujin-pharma-ipo",
+      "name": "Ujin Pharma",
+      "board": "MAIN",
+      "price_low": 145.0,
+      "price_high": 153.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "gmp": 5.0,
+      "gmp_pct": 3.27,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "hotel-polo-towers-ipo",
+      "name": "Hotel Polo Towers",
+      "board": "MAIN",
+      "price_low": 255.0,
+      "price_high": 268.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "appl-containers-ipo",
+      "name": "APPL Containers",
+      "board": "MAIN",
+      "price_low": 774.0,
+      "price_high": 819.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "gmp": 26.0,
+      "gmp_pct": 3.17,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "harit-industries-sme-ipo",
+      "name": "Harit Industries",
+      "board": "SME",
+      "price_low": 114.0,
+      "price_high": 120.0,
+      "open_date": "2026-12-17",
+      "close_date": "2026-12-21",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "sillverton-industries-ipo",
       "name": "Sillverton Industries",
@@ -11,9 +76,9 @@
       "price_high": 72.0,
       "open_date": "2026-12-16",
       "close_date": "2026-12-18",
-      "gmp": 10.0,
-      "gmp_pct": 13.89,
-      "sub_total": null,
+      "gmp": 6.0,
+      "gmp_pct": 8.33,
+      "sub_total": 1.06,
       "sub_source": "ipoguru"
     },
     {
@@ -24,9 +89,9 @@
       "price_high": 110.0,
       "open_date": "2026-12-16",
       "close_date": "2026-12-18",
-      "gmp": 2.0,
-      "gmp_pct": 1.82,
-      "sub_total": null,
+      "gmp": 1.0,
+      "gmp_pct": 0.91,
+      "sub_total": 0.37,
       "sub_source": "ipoguru"
     },
     {
@@ -37,9 +102,9 @@
       "price_high": 194.0,
       "open_date": "2026-12-15",
       "close_date": "2026-12-17",
-      "gmp": 25.0,
-      "gmp_pct": 12.89,
-      "sub_total": 0.35,
+      "gmp": 35.0,
+      "gmp_pct": 18.04,
+      "sub_total": 0.48,
       "sub_source": "ipoguru"
     },
     {
@@ -52,7 +117,7 @@
       "close_date": "2026-12-17",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 1.43,
+      "sub_total": 1.57,
       "sub_source": "ipoguru"
     },
     {
@@ -65,7 +130,7 @@
       "close_date": "2026-12-17",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.68,
+      "sub_total": 0.96,
       "sub_source": "ipoguru"
     },
     {
@@ -78,7 +143,7 @@
       "close_date": "2026-12-17",
       "gmp": 8.0,
       "gmp_pct": 10.39,
-      "sub_total": 1.12,
+      "sub_total": 4.73,
       "sub_source": "ipoguru"
     }
   ]
