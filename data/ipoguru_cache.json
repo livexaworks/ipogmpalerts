@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T10:00:23+05:30",
+  "fetched_at": "2026-12-17T11:00:51+05:30",
   "date": "2026-12-17",
   "count": 11,
   "ipos": [
@@ -13,7 +13,7 @@
       "close_date": "2026-12-21",
       "gmp": 90.0,
       "gmp_pct": 21.18,
-      "sub_total": 0.0,
+      "sub_total": 0.15,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +26,7 @@
       "close_date": "2026-12-21",
       "gmp": 5.0,
       "gmp_pct": 3.27,
-      "sub_total": 0.0,
+      "sub_total": 0.07,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +39,7 @@
       "close_date": "2026-12-21",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.0,
+      "sub_total": 0.04,
       "sub_source": "ipoguru"
     },
     {
@@ -52,7 +52,7 @@
       "close_date": "2026-12-21",
       "gmp": 26.0,
       "gmp_pct": 3.17,
-      "sub_total": 0.0,
+      "sub_total": 1.03,
       "sub_source": "ipoguru"
     },
     {
@@ -78,7 +78,7 @@
       "close_date": "2026-12-18",
       "gmp": 6.0,
       "gmp_pct": 8.33,
-      "sub_total": 1.06,
+      "sub_total": 1.28,
       "sub_source": "ipoguru"
     },
     {
@@ -91,7 +91,7 @@
       "close_date": "2026-12-18",
       "gmp": 1.0,
       "gmp_pct": 0.91,
-      "sub_total": 0.37,
+      "sub_total": 0.4,
       "sub_source": "ipoguru"
     },
     {
@@ -104,7 +104,7 @@
       "close_date": "2026-12-17",
       "gmp": 35.0,
       "gmp_pct": 18.04,
-      "sub_total": 0.48,
+      "sub_total": 0.83,
       "sub_source": "ipoguru"
     },
     {
@@ -117,7 +117,7 @@
       "close_date": "2026-12-17",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 1.57,
+      "sub_total": 1.73,
       "sub_source": "ipoguru"
     },
     {
@@ -130,7 +130,7 @@
       "close_date": "2026-12-17",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.96,
+      "sub_total": 1.0,
       "sub_source": "ipoguru"
     },
     {
@@ -143,7 +143,7 @@
       "close_date": "2026-12-17",
       "gmp": 8.0,
       "gmp_pct": 10.39,
-      "sub_total": 4.73,
+      "sub_total": 8.94,
       "sub_source": "ipoguru"
     }
   ]
