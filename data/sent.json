@@ -1,74 +1,4 @@
 {
-  "2026-12-03": {
-    "channel": {
-      "header": 119,
-      "ipos": {
-        "matangi-rubber-ipo": 120,
-        "a-j-packaging-sme-ipo": 121,
-        "monomark-engineering-india-ipo": 122,
-        "swara-baby-products-ipo": 123,
-        "encube-ethicals-ipo": 124,
-        "vishwas-refoils-consumer-sme-ipo": 125
-      },
-      "done": "2026-12-03T09:53:21+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "monomark-engineering-india-ipo",
-          "encube-ethicals-ipo"
-        ],
-        "682a8cce298c069e": [
-          "monomark-engineering-india-ipo",
-          "encube-ethicals-ipo"
-        ],
-        "0830c9eb11a3b986": [
-          "monomark-engineering-india-ipo",
-          "encube-ethicals-ipo"
-        ]
-      },
-      "done": "2026-12-03T11:01:00+05:30"
-    }
-  },
-  "2026-12-04": {
-    "channel": {
-      "header": 126,
-      "ipos": {
-        "monomark-engineering-india-ipo": 127,
-        "swara-baby-products-ipo": 128,
-        "encube-ethicals-ipo": 129,
-        "vishwas-refoils-consumer-sme-ipo": 130,
-        "integris-medtech-ipo": 131,
-        "tmc-transformers-india-ipo": 132,
-        "travelstack-tech-ipo": 133,
-        "shree-balajee-tapes-packaging-sme-ipo": 134
-      },
-      "done": "2026-12-04T11:07:10+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "monomark-engineering-india-ipo",
-          "encube-ethicals-ipo"
-        ],
-        "682a8cce298c069e": [
-          "monomark-engineering-india-ipo",
-          "encube-ethicals-ipo"
-        ],
-        "0830c9eb11a3b986": [
-          "monomark-engineering-india-ipo",
-          "encube-ethicals-ipo"
-        ]
-      },
-      "done": "2026-12-04T11:53:35+05:30"
-    }
-  },
   "2026-12-07": {
     "channel": {
       "header": 135,
@@ -371,6 +301,27 @@
         ]
       },
       "done": "2026-12-17T11:01:00+05:30"
+    }
+  },
+  "2026-12-21": {
+    "channel": {
+      "header": 223,
+      "ipos": {
+        "carlsberg-india-ipo": 224,
+        "ujin-pharma-ipo": 225,
+        "appl-containers-ipo": 226,
+        "harit-industries-sme-ipo": 227,
+        "hotel-polo-towers-ipo": 228,
+        "anjali-labtech-ipo": 229,
+        "apar-advertisers-sme-ipo": 230,
+        "ecofuel-systems-india-sme-ipo": 231,
+        "neptune-holidays-sme-ipo": 232
+      },
+      "done": "2026-12-21T10:01:14+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
