@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-21T10:00:23+05:30",
+  "fetched_at": "2026-12-21T11:00:58+05:30",
   "date": "2026-12-21",
-  "count": 9,
+  "count": 10,
   "ipos": [
     {
       "ipo_id": "ecofuel-systems-india-sme-ipo",
@@ -26,7 +26,20 @@
       "close_date": "2026-12-23",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.0,
+      "sub_total": 0.01,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "ndr-invit-trust-ipo",
+      "name": "NDR InvIT Trust",
+      "board": "MAIN",
+      "price_low": 144.0,
+      "price_high": 145.0,
+      "open_date": "2026-12-18",
+      "close_date": "2026-12-22",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.05,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +52,7 @@
       "close_date": "2026-12-22",
       "gmp": 266.0,
       "gmp_pct": 49.35,
-      "sub_total": 2.91,
+      "sub_total": 6.06,
       "sub_source": "ipoguru"
     },
     {
@@ -52,7 +65,7 @@
       "close_date": "2026-12-22",
       "gmp": 1.0,
       "gmp_pct": 1.33,
-      "sub_total": 1.68,
+      "sub_total": 2.05,
       "sub_source": "ipoguru"
     },
     {
@@ -63,9 +76,9 @@
       "price_high": 425.0,
       "open_date": "2026-12-17",
       "close_date": "2026-12-21",
-      "gmp": 88.0,
-      "gmp_pct": 20.71,
-      "sub_total": 2.32,
+      "gmp": 80.0,
+      "gmp_pct": 18.82,
+      "sub_total": 4.95,
       "sub_source": "ipoguru"
     },
     {
@@ -78,7 +91,7 @@
       "close_date": "2026-12-21",
       "gmp": 6.5,
       "gmp_pct": 4.25,
-      "sub_total": 1.41,
+      "sub_total": 1.88,
       "sub_source": "ipoguru"
     },
     {
@@ -91,7 +104,7 @@
       "close_date": "2026-12-21",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.09,
+      "sub_total": 0.15,
       "sub_source": "ipoguru"
     },
     {
@@ -102,9 +115,9 @@
       "price_high": 819.0,
       "open_date": "2026-12-17",
       "close_date": "2026-12-21",
-      "gmp": 30.0,
-      "gmp_pct": 3.66,
-      "sub_total": 3.73,
+      "gmp": 29.0,
+      "gmp_pct": 3.54,
+      "sub_total": 4.48,
       "sub_source": "ipoguru"
     },
     {
@@ -115,8 +128,8 @@
       "price_high": 120.0,
       "open_date": "2026-12-17",
       "close_date": "2026-12-21",
-      "gmp": 0.0,
-      "gmp_pct": 0.0,
+      "gmp": 2.5,
+      "gmp_pct": 2.08,
       "sub_total": 0.0,
       "sub_source": "ipoguru"
     }
