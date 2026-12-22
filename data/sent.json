@@ -319,8 +319,21 @@
       "done": "2026-12-22T10:01:10+05:30"
     },
     "bot": {
-      "users": {},
-      "done": null
+      "users": {
+        "ab5edae439e20177": [
+          "anjali-labtech-ipo"
+        ],
+        "5b60f13bfffe295a": [
+          "anjali-labtech-ipo"
+        ],
+        "682a8cce298c069e": [
+          "anjali-labtech-ipo"
+        ],
+        "0830c9eb11a3b986": [
+          "anjali-labtech-ipo"
+        ]
+      },
+      "done": "2026-12-22T11:01:13+05:30"
     }
   }
 }
