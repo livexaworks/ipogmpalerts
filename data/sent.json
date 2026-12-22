@@ -1,39 +1,4 @@
 {
-  "2026-12-07": {
-    "channel": {
-      "header": 135,
-      "ipos": {
-        "encube-ethicals-ipo": 136,
-        "vishwas-refoils-consumer-sme-ipo": 137,
-        "tmc-transformers-india-ipo": 138,
-        "integris-medtech-ipo": 139,
-        "travelstack-tech-ipo": 140,
-        "shree-balajee-tapes-packaging-sme-ipo": 141,
-        "gujarat-victory-forgings-ipo": 142,
-        "yogiraj-powertech-sme-ipo": 143,
-        "shreyas-fabtech-sme-ipo": 144,
-        "cloud-interiors-sme-ipo": 145
-      },
-      "done": "2026-12-07T10:01:18+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "encube-ethicals-ipo"
-        ],
-        "682a8cce298c069e": [
-          "encube-ethicals-ipo"
-        ],
-        "0830c9eb11a3b986": [
-          "encube-ethicals-ipo"
-        ]
-      },
-      "done": "2026-12-07T11:00:57+05:30"
-    }
-  },
   "2026-12-08": {
     "channel": {
       "header": 146,
@@ -335,6 +300,27 @@
         ]
       },
       "done": "2026-12-21T11:01:09+05:30"
+    }
+  },
+  "2026-12-22": {
+    "channel": {
+      "header": 233,
+      "ipos": {
+        "anjali-labtech-ipo": 234,
+        "apar-advertisers-sme-ipo": 235,
+        "ndr-invit-trust-ipo": 236,
+        "ecofuel-systems-india-sme-ipo": 237,
+        "neptune-holidays-sme-ipo": 238,
+        "supreet-chemicals-ipo": 239,
+        "krishna-buildspace-ipo": 240,
+        "sagar-defence-engineering-ipo": 241,
+        "maharaja-polyfab-sme-ipo": 242
+      },
+      "done": "2026-12-22T10:01:10+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }

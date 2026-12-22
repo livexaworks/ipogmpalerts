@@ -1,8 +1,60 @@
 {
-  "fetched_at": "2026-12-21T11:00:58+05:30",
-  "date": "2026-12-21",
-  "count": 10,
+  "fetched_at": "2026-12-22T10:00:20+05:30",
+  "date": "2026-12-22",
+  "count": 9,
   "ipos": [
+    {
+      "ipo_id": "supreet-chemicals-ipo",
+      "name": "Supreet Chemicals",
+      "board": "MAIN",
+      "price_low": 134.0,
+      "price_high": 142.0,
+      "open_date": "2026-12-22",
+      "close_date": "2026-12-24",
+      "gmp": 15.0,
+      "gmp_pct": 10.56,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "sagar-defence-engineering-ipo",
+      "name": "Sagar Defence Engineering",
+      "board": "MAIN",
+      "price_low": 93.0,
+      "price_high": 98.0,
+      "open_date": "2026-12-22",
+      "close_date": "2026-12-24",
+      "gmp": 3.0,
+      "gmp_pct": 3.06,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "krishna-buildspace-ipo",
+      "name": "Krishna Buildspace",
+      "board": "MAIN",
+      "price_low": 129.0,
+      "price_high": 136.0,
+      "open_date": "2026-12-22",
+      "close_date": "2026-12-24",
+      "gmp": 7.0,
+      "gmp_pct": 5.15,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
+    {
+      "ipo_id": "maharaja-polyfab-sme-ipo",
+      "name": "Maharaja Polyfab",
+      "board": "SME",
+      "price_low": 84.0,
+      "price_high": 84.0,
+      "open_date": "2026-12-22",
+      "close_date": "2026-12-24",
+      "gmp": 0.0,
+      "gmp_pct": 0.0,
+      "sub_total": 0.0,
+      "sub_source": "ipoguru"
+    },
     {
       "ipo_id": "ecofuel-systems-india-sme-ipo",
       "name": "Ecofuel Systems India",
@@ -11,9 +63,9 @@
       "price_high": 108.0,
       "open_date": "2026-12-21",
       "close_date": "2026-12-23",
-      "gmp": 10.0,
-      "gmp_pct": 9.26,
-      "sub_total": null,
+      "gmp": 23.0,
+      "gmp_pct": 21.3,
+      "sub_total": 0.43,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +78,7 @@
       "close_date": "2026-12-23",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.01,
+      "sub_total": 0.02,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +91,7 @@
       "close_date": "2026-12-22",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.05,
+      "sub_total": 0.24,
       "sub_source": "ipoguru"
     },
     {
@@ -50,9 +102,9 @@
       "price_high": 539.0,
       "open_date": "2026-12-18",
       "close_date": "2026-12-22",
-      "gmp": 266.0,
-      "gmp_pct": 49.35,
-      "sub_total": 6.06,
+      "gmp": 270.0,
+      "gmp_pct": 50.09,
+      "sub_total": 15.05,
       "sub_source": "ipoguru"
     },
     {
@@ -63,74 +115,9 @@
       "price_high": 75.0,
       "open_date": "2026-12-18",
       "close_date": "2026-12-22",
-      "gmp": 1.0,
-      "gmp_pct": 1.33,
-      "sub_total": 2.05,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "carlsberg-india-ipo",
-      "name": "Carlsberg India",
-      "board": "MAIN",
-      "price_low": 404.0,
-      "price_high": 425.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "gmp": 80.0,
-      "gmp_pct": 18.82,
-      "sub_total": 4.95,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "ujin-pharma-ipo",
-      "name": "Ujin Pharma",
-      "board": "MAIN",
-      "price_low": 145.0,
-      "price_high": 153.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "gmp": 6.5,
-      "gmp_pct": 4.25,
-      "sub_total": 1.88,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "hotel-polo-towers-ipo",
-      "name": "Hotel Polo Towers",
-      "board": "MAIN",
-      "price_low": 255.0,
-      "price_high": 268.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
       "gmp": 0.0,
       "gmp_pct": 0.0,
-      "sub_total": 0.15,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "appl-containers-ipo",
-      "name": "APPL Containers",
-      "board": "MAIN",
-      "price_low": 774.0,
-      "price_high": 819.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "gmp": 29.0,
-      "gmp_pct": 3.54,
-      "sub_total": 4.48,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "harit-industries-sme-ipo",
-      "name": "Harit Industries",
-      "board": "SME",
-      "price_low": 114.0,
-      "price_high": 120.0,
-      "open_date": "2026-12-17",
-      "close_date": "2026-12-21",
-      "gmp": 2.5,
-      "gmp_pct": 2.08,
-      "sub_total": 0.0,
+      "sub_total": 3.24,
       "sub_source": "ipoguru"
     }
   ]
