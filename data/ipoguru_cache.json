@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-23T11:00:58+05:30",
-  "date": "2026-12-23",
-  "count": 6,
+  "fetched_at": "2026-12-24T10:00:18+05:30",
+  "date": "2026-12-24",
+  "count": 4,
   "ipos": [
     {
       "ipo_id": "supreet-chemicals-ipo",
@@ -13,7 +13,7 @@
       "close_date": "2026-12-24",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 1.0,
+      "sub_total": 2.44,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +26,7 @@
       "close_date": "2026-12-24",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.14,
+      "sub_total": 0.25,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +39,7 @@
       "close_date": "2026-12-24",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.63,
+      "sub_total": 1.01,
       "sub_source": "ipoguru"
     },
     {
@@ -52,33 +52,7 @@
       "close_date": "2026-12-24",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.63,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "ecofuel-systems-india-sme-ipo",
-      "name": "Ecofuel Systems India",
-      "board": "SME",
-      "price_low": 102.0,
-      "price_high": 108.0,
-      "open_date": "2026-12-21",
-      "close_date": "2026-12-23",
-      "gmp": null,
-      "gmp_pct": null,
-      "sub_total": 1.38,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "neptune-holidays-sme-ipo",
-      "name": "Neptune Holidays",
-      "board": "SME",
-      "price_low": 68.0,
-      "price_high": 72.0,
-      "open_date": "2026-12-21",
-      "close_date": "2026-12-23",
-      "gmp": null,
-      "gmp_pct": null,
-      "sub_total": 0.13,
+      "sub_total": 0.99,
       "sub_source": "ipoguru"
     }
   ]

@@ -1,40 +1,4 @@
 {
-  "2026-12-09": {
-    "channel": {
-      "header": 158,
-      "ipos": {
-        "yogiraj-powertech-sme-ipo": 159,
-        "cloud-interiors-sme-ipo": 160,
-        "shreyas-fabtech-sme-ipo": 161,
-        "gujarat-victory-forgings-ipo": 162,
-        "mehta-hitech-industries-ipo": 163,
-        "milestone-gears-ipo": 164,
-        "mother-agri-food-sme-ipo": 165,
-        "incred-holdings-ipo": 166,
-        "veritas-finance-ipo": 167,
-        "aditya-creative-ornaments-sme-ipo": 168,
-        "sobo-films-holdings-sme-ipo": 169
-      },
-      "done": "2026-12-09T10:01:23+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-12-09T11:01:08+05:30"
-    }
-  },
   "2026-12-10": {
     "channel": {
       "header": 170,
@@ -329,6 +293,22 @@
         ]
       },
       "done": "2026-12-23T11:01:07+05:30"
+    }
+  },
+  "2026-12-24": {
+    "channel": {
+      "header": 250,
+      "ipos": {
+        "krishna-buildspace-ipo": 251,
+        "maharaja-polyfab-sme-ipo": 252,
+        "sagar-defence-engineering-ipo": 253,
+        "supreet-chemicals-ipo": 254
+      },
+      "done": "2026-12-24T10:00:41+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
