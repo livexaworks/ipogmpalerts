@@ -1,72 +1,4 @@
 {
-  "2026-12-10": {
-    "channel": {
-      "header": 170,
-      "ipos": {
-        "mehta-hitech-industries-ipo": 171,
-        "milestone-gears-ipo": 172,
-        "mother-agri-food-sme-ipo": 173,
-        "sobo-films-holdings-sme-ipo": 174,
-        "aditya-creative-ornaments-sme-ipo": 175,
-        "incred-holdings-ipo": 176,
-        "veritas-finance-ipo": 177,
-        "lalbaba-engineering-ipo": 178,
-        "social-worth-technologies-ipo": 179
-      },
-      "done": "2026-12-10T00:00:58+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "_none"
-        ],
-        "682a8cce298c069e": [
-          "_none"
-        ],
-        "0830c9eb11a3b986": [
-          "_none"
-        ]
-      },
-      "done": "2026-12-10T00:59:08+05:30"
-    }
-  },
-  "2026-12-11": {
-    "channel": {
-      "header": 180,
-      "ipos": {
-        "sobo-films-holdings-sme-ipo": 181,
-        "aditya-creative-ornaments-sme-ipo": 182,
-        "incred-holdings-ipo": 183,
-        "veritas-finance-ipo": 184,
-        "lalbaba-engineering-ipo": 185,
-        "social-worth-technologies-ipo": 186,
-        "atomberg-technologies-ipo": 187,
-        "govindah-nutrition-sme-ipo": 188,
-        "oravel-stays-ltd-oravel-stays-oyo-ipo": 189
-      },
-      "done": "2026-12-11T01:49:12+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "_none"
-        ],
-        "5b60f13bfffe295a": [
-          "atomberg-technologies-ipo"
-        ],
-        "682a8cce298c069e": [
-          "atomberg-technologies-ipo"
-        ],
-        "0830c9eb11a3b986": [
-          "atomberg-technologies-ipo"
-        ]
-      },
-      "done": "2026-12-11T02:56:57+05:30"
-    }
-  },
   "2026-12-14": {
     "channel": {
       "header": 190,
@@ -322,6 +254,23 @@
         ]
       },
       "done": "2026-12-24T11:01:14+05:30"
+    }
+  },
+  "2026-12-28": {
+    "channel": {
+      "header": 255,
+      "ipos": {
+        "conceptia-technologies-sme-ipo": 256,
+        "oswal-cables-ipo": 257,
+        "shriram-food-industry-ipo": 258,
+        "transline-technologies-ipo": 259,
+        "utazzo-services-sme-ipo": 260
+      },
+      "done": "2026-12-28T10:00:57+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
