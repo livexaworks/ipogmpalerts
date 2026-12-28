@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T10:00:29+05:30",
+  "fetched_at": "2026-12-28T11:00:50+05:30",
   "date": "2026-12-28",
   "count": 5,
   "ipos": [
@@ -13,7 +13,7 @@
       "close_date": "2026-12-30",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.0,
+      "sub_total": 0.1,
       "sub_source": "ipoguru"
     },
     {
@@ -26,7 +26,7 @@
       "close_date": "2026-12-30",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.0,
+      "sub_total": 0.33,
       "sub_source": "ipoguru"
     },
     {
@@ -39,7 +39,7 @@
       "close_date": "2026-12-30",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.0,
+      "sub_total": 0.22,
       "sub_source": "ipoguru"
     },
     {
@@ -52,7 +52,7 @@
       "close_date": "2026-12-30",
       "gmp": null,
       "gmp_pct": null,
-      "sub_total": 0.0,
+      "sub_total": 2.94,
       "sub_source": "ipoguru"
     },
     {
