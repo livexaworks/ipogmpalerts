@@ -1,34 +1,4 @@
 {
-  "2026-12-14": {
-    "channel": {
-      "header": 190,
-      "ipos": {
-        "lalbaba-engineering-ipo": 191,
-        "social-worth-technologies-ipo": 192,
-        "atomberg-technologies-ipo": 193,
-        "govindah-nutrition-sme-ipo": 194,
-        "oravel-stays-ltd-oyo-ipo": 195
-      },
-      "done": "2026-12-14T10:00:48+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "atomberg-technologies-ipo"
-        ],
-        "5b60f13bfffe295a": [
-          "atomberg-technologies-ipo"
-        ],
-        "682a8cce298c069e": [
-          "atomberg-technologies-ipo"
-        ],
-        "0830c9eb11a3b986": [
-          "atomberg-technologies-ipo"
-        ]
-      },
-      "done": "2026-12-14T11:01:03+05:30"
-    }
-  },
   "2026-12-15": {
     "channel": {
       "header": 196,
@@ -290,6 +260,23 @@
         ]
       },
       "done": "2026-12-28T11:00:59+05:30"
+    }
+  },
+  "2026-12-29": {
+    "channel": {
+      "header": 261,
+      "ipos": {
+        "conceptia-technologies-sme-ipo": 262,
+        "oswal-cables-ipo": 263,
+        "shriram-food-industry-ipo": 264,
+        "transline-technologies-ipo": 265,
+        "utazzo-services-sme-ipo": 266
+      },
+      "done": "2026-12-29T10:00:51+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
