@@ -1,36 +1,4 @@
 {
-  "2026-12-15": {
-    "channel": {
-      "header": 196,
-      "ipos": {
-        "atomberg-technologies-ipo": 197,
-        "govindah-nutrition-sme-ipo": 198,
-        "oravel-stays-ltd-oyo-ipo": 199,
-        "dasra-healthcare-sme-ipo": 200,
-        "alps-digital-devices-sme-ipo": 201,
-        "meta-tech-ventures-sme-ipo": 202,
-        "paptech-corp-sme-ipo": 203
-      },
-      "done": "2026-12-15T03:13:24+05:30"
-    },
-    "bot": {
-      "users": {
-        "ab5edae439e20177": [
-          "atomberg-technologies-ipo"
-        ],
-        "5b60f13bfffe295a": [
-          "atomberg-technologies-ipo"
-        ],
-        "682a8cce298c069e": [
-          "atomberg-technologies-ipo"
-        ],
-        "0830c9eb11a3b986": [
-          "atomberg-technologies-ipo"
-        ]
-      },
-      "done": "2026-12-15T05:04:18+05:30"
-    }
-  },
   "2026-12-16": {
     "channel": {
       "header": 204,
@@ -296,6 +264,22 @@
         ]
       },
       "done": "2026-12-29T11:01:02+05:30"
+    }
+  },
+  "2026-12-30": {
+    "channel": {
+      "header": 267,
+      "ipos": {
+        "conceptia-technologies-sme-ipo": 268,
+        "oswal-cables-ipo": 269,
+        "shriram-food-industry-ipo": 270,
+        "transline-technologies-ipo": 271
+      },
+      "done": "2026-12-30T10:00:49+05:30"
+    },
+    "bot": {
+      "users": {},
+      "done": null
     }
   }
 }
