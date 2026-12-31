@@ -1,59 +1,6 @@
 {
-  "fetched_at": "2026-12-30T11:00:55+05:30",
-  "date": "2026-12-30",
-  "count": 4,
-  "ipos": [
-    {
-      "ipo_id": "oswal-cables-ipo",
-      "name": "Oswal Cables",
-      "board": "MAIN",
-      "price_low": 100.0,
-      "price_high": 106.0,
-      "open_date": "2026-12-28",
-      "close_date": "2026-12-30",
-      "gmp": null,
-      "gmp_pct": null,
-      "sub_total": 2.0,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "shriram-food-industry-ipo",
-      "name": "Shriram Food Industry",
-      "board": "MAIN",
-      "price_low": 52.0,
-      "price_high": 57.0,
-      "open_date": "2026-12-28",
-      "close_date": "2026-12-30",
-      "gmp": null,
-      "gmp_pct": null,
-      "sub_total": 7.0,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "transline-technologies-ipo",
-      "name": "Transline Technologies",
-      "board": "MAIN",
-      "price_low": 252.0,
-      "price_high": 265.0,
-      "open_date": "2026-12-28",
-      "close_date": "2026-12-30",
-      "gmp": null,
-      "gmp_pct": null,
-      "sub_total": 4.51,
-      "sub_source": "ipoguru"
-    },
-    {
-      "ipo_id": "conceptia-technologies-sme-ipo",
-      "name": "Conceptia Technologies",
-      "board": "SME",
-      "price_low": 77.0,
-      "price_high": 81.0,
-      "open_date": "2026-12-28",
-      "close_date": "2026-12-30",
-      "gmp": null,
-      "gmp_pct": null,
-      "sub_total": 226.76,
-      "sub_source": "ipoguru"
-    }
-  ]
+  "fetched_at": "2026-12-31T10:00:23+05:30",
+  "date": "2026-12-31",
+  "count": 0,
+  "ipos": []
 }
